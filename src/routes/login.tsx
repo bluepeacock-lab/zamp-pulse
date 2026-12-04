@@ -79,6 +79,26 @@ function LoginPage() {
               )}
             </button>
           </form>
+          <div className="mt-6 rounded-lg border border-dashed border-teal-300 bg-teal-50 px-4 py-3 text-sm text-gray-700">
+            <p className="font-semibold text-gray-900">Try the demo</p>
+            <p className="mt-1">
+              Email: <span className="font-mono">demo@zamp.ai</span>
+            </p>
+            <p>
+              Password: <span className="font-mono">Pulse2026</span>
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setEmail("demo@zamp.ai");
+                setPassword("Pulse2026");
+              }}
+              className="mt-2 text-sm font-medium underline"
+              style={{ color: "#00957C" }}
+            >
+              Fill these in for me
+            </button>
+          </div>
         </div>
       </div>
       <footer className="text-center text-sm text-gray-500 pt-4">

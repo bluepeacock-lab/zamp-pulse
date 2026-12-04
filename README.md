@@ -60,7 +60,7 @@ bun install
 1. Open your Supabase project SQL Editor.
 2. Run `supabase_setup.sql` to create the schema, tables, views, RLS policies, indexes, and seed data.
 3. Enable the **Email** provider in Supabase Auth and disable **Confirm email**.
-4. Create a test user: `demo@zamp.ai` / `ZampDemo2026!`.
+4. Create a test user: `demo@zamp.ai` / `Pulse2026`.
 
 ### 3. Configure Supabase credentials
 
@@ -85,7 +85,7 @@ Open `http://localhost:8080` (or the port shown in the terminal). The app redire
 
 | Email | Password |
 |-------|----------|
-| `demo@zamp.ai` | `ZampDemo2026!` |
+| `demo@zamp.ai` | `Pulse2026` |
 
 ## Available scripts
 
